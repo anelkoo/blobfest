@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "target": "esnext", "module": "esnext", "moduleResolution": "bundler",
+    "lib": ["esnext", "dom", "dom.iterable"], "types": ["node", "vite/client", "svelte"],
+    "strict": true, "noEmit": true, "skipLibCheck": true,
+    "erasableSyntaxOnly": true, "verbatimModuleSyntax": true, "allowImportingTsExtensions": true
+  },
+  "contentMappers": [{ "package": "@sveltejs/ts-content-mapper" }],
+  "include": ["server", "shared", "src", "test", "vite.config.ts"]
+}
